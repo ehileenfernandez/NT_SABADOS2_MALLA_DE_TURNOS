@@ -1,0 +1,1 @@
+print("En este archivo se progrmara la historia de usuario 1.2")
