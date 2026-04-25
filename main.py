@@ -1,4 +1,7 @@
 from utils.users_simulated import generate_users
+from notebook.dataCleaning import data_cleaning
+from notebook.dataDescription import data_description
+
 from utils.ErrorestablaRoles import generate_roles
 import pandas as pd
 
@@ -27,3 +30,11 @@ print(simulated_df_rol)
 
 
 
+print(simulated_df)
+
+processed_df = data_cleaning(simulated_df)
+print(processed_df)
+
+#Data Description
+
+data_description(processed_df,'Usuarios Simulados')
