@@ -20,6 +20,7 @@ def generate_roles(numberRoles):
         errorProbability=random.random()
         if errorProbability <0.1:
             rol["id"]=random.choice([None, -1, 0])
+            rol["role_name"]=rol["role_name"].swapcase()
             
         elif errorProbability <0.2:
             rol["add_shift"]=random.choice(["t", "f", "si", "no", 0, None])
