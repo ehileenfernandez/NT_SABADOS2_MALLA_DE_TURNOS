@@ -1,0 +1,52 @@
+[
+  {
+    "campaignId":1,
+    "campaignName":"Abinbev",
+    "status":true
+  },
+  {
+    "campaignId":2,
+    "campaignName":"BOLD INGLES",
+    "status":true
+  },
+  {
+    "campaignId":3,
+    "campaignName":"Wingo",
+    "status":false
+  },
+  {
+    "campaignId":4,
+    "campaignName":"CHAZKI",
+    "status":true
+  },
+  {
+    "campaignId":5,
+    "campaignName":"LILA",
+    "status":false
+  },
+  {
+    "campaignId":6,
+    "campaignName":"BOLD FRANCES",
+    "status":true
+  },
+  {
+    "campaignId":7,
+    "campaignName":"BOLD ITALIANO",
+    "status":true
+  },
+  {
+    "campaignId":8,
+    "campaignName":"BOLD PORTUGUES",
+    "status":true
+  },
+  {
+    "campaignId":9,
+    "campaignName":"BOLD ALEMAN",
+    "status":true
+  },
+  {
+    "campaignId":10,
+    "campaignName":"STIHL",
+    "status":true
+  }
+]

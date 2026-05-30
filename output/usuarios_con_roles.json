@@ -1,0 +1,145 @@
+[
+  {
+    "idTypeId":1,
+    "numberId":"1000000001",
+    "roleId":5,
+    "status":true,
+    "teamLeaderId":null,
+    "userFullName":"Kenny Figueroa",
+    "userId":1,
+    "roleName":"Administrador",
+    "teamLeaderName":null
+  },
+  {
+    "idTypeId":1,
+    "numberId":"1000000002",
+    "roleId":4,
+    "status":true,
+    "teamLeaderId":null,
+    "userFullName":"Carlos Director",
+    "userId":2,
+    "roleName":"Director de Operaciones",
+    "teamLeaderName":null
+  },
+  {
+    "idTypeId":1,
+    "numberId":"1000000003",
+    "roleId":2,
+    "status":true,
+    "teamLeaderId":2.0,
+    "userFullName":"Maria Team Leader",
+    "userId":3,
+    "roleName":"Team Leader",
+    "teamLeaderName":"Carlos Director"
+  },
+  {
+    "idTypeId":1,
+    "numberId":"1000000004",
+    "roleId":1,
+    "status":true,
+    "teamLeaderId":3.0,
+    "userFullName":"Juan Agente",
+    "userId":4,
+    "roleName":"Asesor",
+    "teamLeaderName":"Maria Team Leader"
+  },
+  {
+    "idTypeId":1,
+    "numberId":"1000000005",
+    "roleId":1,
+    "status":true,
+    "teamLeaderId":3.0,
+    "userFullName":"Ana Gomez",
+    "userId":5,
+    "roleName":"Asesor",
+    "teamLeaderName":"Maria Team Leader"
+  },
+  {
+    "idTypeId":1,
+    "numberId":"1000000006",
+    "roleId":1,
+    "status":true,
+    "teamLeaderId":3.0,
+    "userFullName":"Luis Perez",
+    "userId":6,
+    "roleName":"Asesor",
+    "teamLeaderName":"Maria Team Leader"
+  },
+  {
+    "idTypeId":1,
+    "numberId":"1000000007",
+    "roleId":1,
+    "status":true,
+    "teamLeaderId":3.0,
+    "userFullName":"Sofia Martinez",
+    "userId":7,
+    "roleName":"Asesor",
+    "teamLeaderName":"Maria Team Leader"
+  },
+  {
+    "idTypeId":1,
+    "numberId":"1000000008",
+    "roleId":1,
+    "status":false,
+    "teamLeaderId":3.0,
+    "userFullName":"Pedro Inactivo",
+    "userId":8,
+    "roleName":"Asesor",
+    "teamLeaderName":"Maria Team Leader"
+  },
+  {
+    "idTypeId":1,
+    "numberId":"1000000009",
+    "roleId":1,
+    "status":true,
+    "teamLeaderId":3.0,
+    "userFullName":"Laura Bold",
+    "userId":9,
+    "roleName":"Asesor",
+    "teamLeaderName":"Maria Team Leader"
+  },
+  {
+    "idTypeId":1,
+    "numberId":"1000000010",
+    "roleId":1,
+    "status":true,
+    "teamLeaderId":3.0,
+    "userFullName":"Diego Bold",
+    "userId":10,
+    "roleName":"Asesor",
+    "teamLeaderName":"Maria Team Leader"
+  },
+  {
+    "idTypeId":1,
+    "numberId":"1000000011",
+    "roleId":1,
+    "status":true,
+    "teamLeaderId":3.0,
+    "userFullName":"Carlos Mendez",
+    "userId":11,
+    "roleName":"Asesor",
+    "teamLeaderName":"Maria Team Leader"
+  },
+  {
+    "idTypeId":1,
+    "numberId":"1000000012",
+    "roleId":1,
+    "status":true,
+    "teamLeaderId":3.0,
+    "userFullName":"Valentina Torres",
+    "userId":12,
+    "roleName":"Asesor",
+    "teamLeaderName":"Maria Team Leader"
+  },
+  {
+    "idTypeId":1,
+    "numberId":"1000000013",
+    "roleId":1,
+    "status":true,
+    "teamLeaderId":3.0,
+    "userFullName":"Andres Castillo",
+    "userId":13,
+    "roleName":"Asesor",
+    "teamLeaderName":"Maria Team Leader"
+  }
+]

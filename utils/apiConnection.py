@@ -17,13 +17,13 @@ def getApi(service , body=None):
 
     return df
 
-body = {
-    "usersIds": [4, 5],
-    "mondayDate": "2026-05-18",
-    "sundayDate": "2026-05-24",
-}
+# body = {
+#     "usersIds": [4, 5],
+#     "mondayDate": "2026-05-18",
+#     "sundayDate": "2026-05-24",
+# }
 
-# api_shift_schedules =getApi('shift_schedules/historical_shifts_schedules', body)
-# api_users = getApi('users')
-api_campaigns = getApi('campaigns')
-print(api_campaigns)
+# # api_shift_schedules =getApi('shift_schedules/historical_shifts_schedules', body)
+# # api_users = getApi('users')
+# api_campaigns = getApi('campaigns')
+# print(api_campaigns)

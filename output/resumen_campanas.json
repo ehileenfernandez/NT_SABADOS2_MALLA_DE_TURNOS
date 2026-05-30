@@ -1,0 +1,12 @@
+[
+  {
+    "status":false,
+    "count":2,
+    "label":"Inactiva"
+  },
+  {
+    "status":true,
+    "count":8,
+    "label":"Activa"
+  }
+]
